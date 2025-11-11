@@ -1,0 +1,2119 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store|category</title>
+    <link rel="icon" href="images/icon/icon.png">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="top-header d-flex  align-items-center py-2">
+            <div class="container">
+                <div class="row"> <!--لدينا سطر و 3 اعمدة كل عمود مساحته 4 اعمدة من اصل 12-->
+
+
+                    <div class="col-6 col-md-4">
+                        <a href="">
+                            <img width="165" src="images/icon/icon1.png" alt="logo">
+                        </a>
+                    </div>
+
+
+                    <div class="col-6 col-md-4">
+                        <input type="text" class="form-control" placeholder="انقر للبحث">
+                    </div>
+
+
+                    <div
+                        class="col-md-4 left-header d-flex  align-items-center d-none d-md-none d-lg-flex d-xl-flex justify-content-end">
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+                            <i class="fa-solid fa-bag-shopping icon"></i>
+                        </a>
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+                            <i class="fa-solid fa-user icon"></i>
+                        </a>
+                        <a href="">
+                            <i class="fa-solid fa-heart icon"></i>
+                        </a>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="button-header">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="fa-solid fa-bars"></span>
+                    </button>
+
+                    <div>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+
+                        <button class="navbar-toggler menu-icon" type="button">
+                            <i class="fa-solid fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الخواتم</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الأساور</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">القلائد</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الألماس</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الذهب</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الفضة</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">التشكيلة الجديدة</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html"> </a>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+
+    </header>
+
+
+    <!--start bunner-->
+
+    <section class="bunner">
+        <h1 class="category-title">قسم الخواتم</h1>
+    </section>
+
+
+    <div class="container mt-4 ">
+        <button class="navbar-toggler menu-icon d-sm-none search" type="button" data-bs-toggle="offcanvas"
+            href="#filter">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <div class="row">
+
+            <div class="col-md-3 d-none  d-md-block">
+                <div class="filter-section sticky-lg-top">
+
+                    <h4 class="filter-title">فلترة بالبحث</h4>
+                    <input type="text" class="form-control" placeholder="ابحث باسم المنتج">
+
+                    <input list="categories" placeholder="اختر نوع المجوهرات" class="form-select mt-3">
+                    <datalist id="categories">
+                        <option selected disabled>اختر نوع المجوهرات</option>
+                        <option value="الخواتم"></option>
+                        <option value="الأساور"></option>
+                        <option value="القلائد"></option>
+                        <option value="الألماس"></option>
+                        <option value="الذهب"></option>
+                        <option value="الفضة"></option>
+                        <option value="التشكيلة الجديدة"></option>
+                    </datalist>
+
+
+                    <hr>
+
+                    <h4 class="filter-title">فلترة حسب التصنيف</h4>
+                    <div class="filter-radio">
+                        <div>
+                            <input name="material" type="radio" id="gold" class="form-check-input">
+                            <label for="gold" class="form-label">ذهب</label>
+                        </div>
+                        <div>
+                            <input name="material" type="radio" id="diamond" class="form-check-input">
+                            <label for="diamond" class="form-label">ألماس</label>
+                        </div>
+                        <div>
+                            <input name="material" type="radio" id="silver" class="form-check-input">
+                            <label for="silver" class="form-label">فضة</label>
+                        </div>
+                        <div>
+                            <input name="material" type="radio" id="stones" class="form-check-input">
+                            <label for="stones" class="form-label">أحجار كريمة</label>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <h4 class="filter-title">فلترة حسب التصميم</h4>
+                    <div class="filter-radio">
+                        <div>
+                            <input name="style" type="radio" id="classic" class="form-check-input">
+                            <label for="classic" class="form-label">كلاسيكي</label>
+                        </div>
+                        <div>
+                            <input name="style" type="radio" id="modern" class="form-check-input">
+                            <label for="modern" class="form-label">عصري</label>
+                        </div>
+                        <div>
+                            <input name="style" type="radio" id="luxury" class="form-check-input">
+                            <label for="luxury" class="form-label">فخم</label>
+                        </div>
+                        <div>
+                            <input name="style" type="radio" id="simple" class="form-check-input">
+                            <label for="simple" class="form-label">ناعم</label>
+                        </div>
+                        <div>
+                            <input name="style" type="radio" id="engraved" class="form-check-input">
+                            <label for="engraved" class="form-label">منقوش</label>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="col-md-9">
+                <div class="row row-cols-2 row-cols-md-4 ">
+                    <div class="col product mb-3 stones">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#quick-product-2" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/product/product2.jpg" alt=" product">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم الورد</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم أنيق مرصّع بأحجار ناعمة مستوحى من الورد</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $1000</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة
+                                    إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 gold">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#quick-product-6" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/product/product7.jpg" alt="product">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم ذهب</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم كلاسيكي بوزن خفيف من الذهب الأصفر</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $300</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة
+                                    إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 gold ">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#slider-product-6" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/slider products/products6.png" alt="product">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم زفاف</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم زفاف كلاسيكي مصقول من الذهب الأصفر بتصميم إيطالي.</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $650</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة
+                                    إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 diamonds ">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#slider-product-11" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/slider products/products11.png" alt="product">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم خطوبة</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم ألماس بقصة بيضاوية مع إطار من الذهب الأبيض.</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $4900</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة
+                                    إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 diamonds">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/special products/special2.jpg" alt="خاتم ألماس راقي">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم ألماس راقي</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم من الذهب الأبيض مرصع بألماس دائري</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price"><span>السعر: $4100</span></div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 gold ">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/special products/special7.jpg" alt="خاتم ذهب وردي">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم ذهب وردي</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم من الذهب الوردي بتفاصيل تضفي لمسة ناعمة</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $720</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')" class="btn btn-success w-100">
+                                    إضافة إلى مجموعتي
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 gold ">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#slider-product-3" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/slider products/products2.png" alt=" product">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم ذهب أبيض</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم ذهب أبيض بتصميم كلاسيكي ناعم</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $600</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة
+                                    إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 stones">
+                        <div class="card overflow-hidden card-product d-flex flex-column h-100">
+                            <div class="quick-icons">
+                                <a href="#" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+                            </div>
+                            <img src="images/special products/special13.jpg" alt="product">
+                            <div class="product-info d-flex flex-column h-100">
+                                <div class="text-content flex-grow-1">
+                                    <h3>خاتم الزفير</h3>
+                                    <div class="product-description-wrapper">
+                                        <p>خاتم بحجر الزفير الأزرق يزيد إطلالتك لمسة ملكية</p>
+                                    </div>
+                                </div>
+                                <div class="starts">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر: $1250</span>
+                                </div>
+                                <button onclick="alert('تم إضافته لمجموعتك الخاصة ')"
+                                    class="btn btn-success w-100">إضافة إلى مجموعتي</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- start Footer-->
+    <footer>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4   ">
+                <div class="col f1 mb-3">
+                    <img class="w-75" src="images/icon/icon-f.png" alt="logo">
+                    <p>حيث تلتقي أصالة المجوهرات بـأحدث التصاميم العالمية. نقدم لك مجموعة فريدة لأن جمالك يستحق أن يتألق
+                        بأرقى وأجمل المجوهرات</p>
+                </div>
+
+                <div class="col f2 mb-3">
+                    <h3>مواقعنا</h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">فيسبوك</a></li>
+                        <li><a href="">انستاغرام</a></li>
+                        <li><a href="">واتساب</a></li>
+                        <li><a href="">تلغرام</a></li>
+
+                    </ul>
+                </div>
+
+
+                <div class="col f3 mb-3">
+                    <h3>التصنيفات</h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">الألماس</a></li>
+                        <li><a href="">الذهب</a></li>
+                        <li><a href="">الفضة</a></li>
+                        <li><a href="">الأحجار الملونة</a></li>
+                    </ul>
+                </div>
+
+                <div class="col f4 mb-3 text-center">
+                    <h3>النشرة البريدية</h3>
+                    <p>للإطلاع على كل ما هو جديد</p>
+                    <form action="">
+                        <input type="text" placeholder="أدخل بريديك الإلكتروني" class="form-control mb-3">
+                        <button class="btn btn btn-warning w-100  w-75">اشتراك</button>
+                    </form>
+                </div>
+
+            </div>
+
+
+            <div class="row row-cols-1 row-cols-md-2 mt-3">
+                <div class="col mb-3">
+                    <ul class="list-unstyled d-flex flex-wrap ff1  ">
+                        <li class="me-4 mb-2"><i class="fa-solid fa-location-dot"></i>سوريا - ادلب</li>
+                        <li class="me-4 mb-2"><i class="fa-solid fa-phone"></i>+96388642271</li>
+                        <li class="me-4 mb-2"><i class="fa-solid fa-envelope"></i>yaqouta@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="col d-flex justify-content-end ">
+                    <p class="text-white text-center">متجر ياقوتة للمجوهرات | &copy; جميع الحقوق محفوظة </p>
+                </div>
+            </div>
+
+
+        </div>
+    </footer>
+    
+    <!-- cart سلة المشتريات -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart">مجموعتي المختارة</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="row-min-cart">
+                <div class="col mini-cart d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/slider products/products4.png" alt="cart">
+                    <p>أساور هندية</p>
+                    <div class="btn-group btns-quantity btn-cart">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                    <i class="fa-solid fa-trash dele-cart"></i>
+                </div>
+
+                <div class="col mini-cart d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/slider products/products3.png" alt="cart">
+                    <p>أقراط فضة</p>
+                    <div class="btn-group btns-quantity btn-cart">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                    <i class="fa-solid fa-trash dele-cart"></i>
+                </div>
+
+                <div class="col mini-cart d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/slider products/products2.png" alt="cart">
+                    <p>خاتم ذهب</p>
+                    <div class="btn-group btns-quantity btn-cart">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                    <i class="fa-solid fa-trash dele-cart"></i>
+                </div>
+
+                <div class="col mini-cart d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/slider products/products1.png" alt="cart">
+                    <p>قلادة ألماس</p>
+                    <div class="btn-group btns-quantity btn-cart">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                    <i class="fa-solid fa-trash dele-cart "></i>
+                </div>
+            </div>
+
+            <div class="d-flex flex-column gap-3 ">
+                <p class="alert alert-success p-3 my-3 text-center">السعر الإجمالي : $5330</p>
+                <a href="cart.html"><button class="btn btn-warning w-100 ">عرض السلة</button></a>
+                <a href="checkout.html"><button class="btn btn-success w-100">إتمام الطلب</button></a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- filter -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="filter" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="filter">الفلترة</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="filter-section sticky-lg-top">
+
+                <h4 class="filter-title">فلترة بالبحث</h4>
+                <input type="text" class="form-control" placeholder="ابحث باسم المنتج">
+
+                <select name="" id="" class="form-select mt-3">
+                    <option value="rings">الخواتم</option>
+                    <option value="bracelets">الأساور</option>
+                    <option value="necklaces">القلائد</option>
+                    <option value="diamond">الألماس</option>
+                    <option value="gold">الذهب</option>
+                    <option value="silver">الفضة</option>
+                    <option value="new">التشكيلة الجديدة</option>
+                </select>
+
+                <hr>
+
+                <h4 class="filter-title">فلترة حسب التصنيف</h4>
+                <div class="filter-radio">
+                    <div>
+                        <input name="material" type="radio" id="gold" class="form-check-input">
+                        <label for="gold" class="form-label">ذهب</label>
+                    </div>
+                    <div>
+                        <input name="material" type="radio" id="diamond" class="form-check-input">
+                        <label for="diamond" class="form-label">ألماس</label>
+                    </div>
+                    <div>
+                        <input name="material" type="radio" id="silver" class="form-check-input">
+                        <label for="silver" class="form-label">فضة</label>
+                    </div>
+                    <div>
+                        <input name="material" type="radio" id="stones" class="form-check-input">
+                        <label for="stones" class="form-label">أحجار كريمة</label>
+                    </div>
+                </div>
+
+                <hr>
+
+                <h4 class="filter-title">فلترة حسب التصميم</h4>
+                <div class="filter-radio">
+                    <div>
+                        <input name="style" type="radio" id="classic" class="form-check-input">
+                        <label for="classic" class="form-label">كلاسيكي</label>
+                    </div>
+                    <div>
+                        <input name="style" type="radio" id="modern" class="form-check-input">
+                        <label for="modern" class="form-label">عصري</label>
+                    </div>
+                    <div>
+                        <input name="style" type="radio" id="luxury" class="form-check-input">
+                        <label for="luxury" class="form-label">فخم</label>
+                    </div>
+                    <div>
+                        <input name="style" type="radio" id="simple" class="form-check-input">
+                        <label for="simple" class="form-label">ناعم</label>
+                    </div>
+                    <div>
+                        <input name="style" type="radio" id="engraved" class="form-check-input">
+                        <label for="engraved" class="form-label">منقوش</label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- login تسجيل الدخول -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول إلى حسابك</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mimi-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم أو عنوان البريد الإلكتروني</label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3 position-relative password-wrapper">
+                        <label for="Password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control password-input" id="Password">
+                        <i class="fa-solid fa-eye-slash toggle-password"></i>
+                    </div>
+
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكر بيــانــاتـــي</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 my-3">
+                        <i class="fa-solid fa-user p-1"></i>
+                        تسجيل الدخول
+                    </button>
+                </form>
+
+                <hr>
+
+                <div>
+                    <a href="" class="btn btn-danger w-100 my-3">هل نسيت كلمة المرور ؟</a>
+                </div>
+
+                <div class="text-center">
+                    <a href="" class="btn btn-success w-100 my-3">
+                        <i class="fa-solid fa-user-plus p-1"></i>
+                        إنشاء حساب جديد
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!--modal-->
+    <div>
+
+
+        <div class="modal fade" id="quick-product-1" aria-hidden="true" aria-labelledby="quick-product-1-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-1-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product1.jpg"
+                                    alt="صورة عقد الألماس">
+                                <a href="product.html"><button class="btn btn-primary w-100 mb-2">كافة
+                                        التفاصيل</button></a>
+                            </div>
+
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">عقد الألماس</h1>
+                                <p class="product-description">تصميم فاخر يبرز فخامتك في كل مناسبة. عقد مرصع بأفخم قطع
+                                    الألماس الأبيض، بقصة بريليانت متلألئة، يعكس بريقاً لا مثيل له ويزيد من تألق إطلالتك
+                                    المسائية مما يجعلك محط الأنظار. إنه التعبير الأمثل عن الرقي الخالد والذوق الرفيع.
+                                </p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $2500</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-2" aria-hidden="true" aria-labelledby="quick-product-2-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-2-label">من قسم الأحجار الملونة</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product2.jpg"
+                                    alt="صورة خاتم الورد"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">خاتم الورد</h1>
+                                <p class="product-description">خاتم أنيق مرصّع بأحجار ناعمة مستوحى من الورد. تصميم رقيق
+                                    يناسب الإطلالات اليومية ويضيف لمسة أنوثة ورقة.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1000</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الأحجار الملونة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-3" aria-hidden="true" aria-labelledby="quick-product-3-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-3-label">من قسم الأحجار الملونة</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product3.jpg"
+                                    alt="صورة أقراط الزمرد"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">أقراط الزمرد</h1>
+                                <p class="product-description">تفاصيل راقية تضيف بريقًا طبيعيًا لإطلالتك. أقراط متدلية
+                                    بقطع
+                                    زمرد خضراء فخمة ولامعة، مثالية للمناسبات الخاصة والسهرات الراقية.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $700</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الأحجار الملونة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-4" aria-hidden="true" aria-labelledby="quick-product-4-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-4-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product5.jpg"
+                                    alt="صورة سوار الذهب"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">سوار الذهب</h1>
+                                <p class="product-description">قطعة تفيض فخامة مع تفاصيل من الذهب الأصفر الخالص. سوار
+                                    عريض
+                                    بتصميم عصري
+                                    يضيف لمسة جريئة ومميزة لإطلالتك اليومية.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1250</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-5" aria-hidden="true" aria-labelledby="quick-product-5-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-5-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product6.jpg"
+                                    alt="صورة العقد الفضي"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">العقد الفضي</h1>
+                                <p class="product-description">لتضيفي لمسة ضوء خافتة لإطلالة أنيقة. عقد رفيع مرصع بأحجار
+                                    ألماس صغيرة متلألئة، مثالي لإبراز جمال الترقوة وإضافة لمسة بسيطة راقية.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1100</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-6" aria-hidden="true" aria-labelledby="quick-product-6-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-6-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product7.jpg"
+                                    alt="صورة خاتم ذهب"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">خاتم ذهب</h1>
+                                <p class="product-description">خاتم كلاسيكي بوزن خفيف من الذهب الأصفر. قطعة أساسية لا
+                                    غنى
+                                    عنها، تمنحك إطلالة تقليدية أنيقة وراحة مثالية للاستخدام اليومي.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $300</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-7" aria-hidden="true" aria-labelledby="quick-product-7-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-7-label">من قسم الأحجار الملونة</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product8.jpg"
+                                    alt="صورة عقد الياقوت"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">عقد الياقوت</h1>
+                                <p class="product-description">قلادة من الذهب الأبيض مرصعة بحجر ياقوت أحمر مركزي. جوهرة
+                                    ملكية تضفي لمسة من الأناقة الكلاسيكية الفائقة واللون الجريء.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1600</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الأحجار الملونة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-8" aria-hidden="true" aria-labelledby="quick-product-8-label" tab
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-8-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product9.jpg"
+                                    alt="صورة سوار الكف"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">سوار الكف</h1>
+                                <p class="product-description">سوار أنيق بتصميم كف مرصع بأحجار صغيرة. تصميم فريد يجمع
+                                    بين
+                                    التقليدية والعصرية، مثالي لإضافة لمسة شرقية إلى إطلالتك.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star-half-stroke"></i> <i class="fa-regular fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1200</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-9" aria-hidden="true" aria-labelledby="quick-product-9-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-9-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product10.jpg"
+                                    alt="صورة ساعة ألماس"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">ساعة ألماس</h1>
+                                <p class="product-description">ساعة يد نسائية بإطار مرصع بالألماس الفاخر. مزيج من الدقة
+                                    والرفاهية، قطعة استثمارية لا تقدر بثمن وتليق بأفخم المناسبات.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half-stroke"></i>
+                                    </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $2500</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-10" aria-hidden="true" aria-labelledby="quick-product-10-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-10-label">من قسم الأحجار الملونة</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product4.jpg"
+                                    alt="صورة طقم اللؤلؤ"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">طقم اللؤلؤ</h1>
+                                <p class="product-description">مزيج من النعومة والرقي لإطلالة أنثوية متكاملة. طقم
+                                    كلاسيكي من
+                                    اللؤلؤ الطبيعي عالي الجودة. اللؤلؤ طبيعي مزروع، بحجم 8 مم، مع مشابك من الذهب
+                                    الأبيض مثالي لحفلات الزفاف والمناسبات الرسمي
+                                </p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1400</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الأحجار الملونة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-11" aria-hidden="true" aria-labelledby="quick-product-11-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-11-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product11.jpg"
+                                    alt="صورة أقراط الذهب"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">أقراط الذهب</h1>
+                                <p class="product-description">أقراط ذهبية فاخرة بتصميم شبكي أنيق. خيار مثالي لإضفاء
+                                    لمسة
+                                    لمعان يومية دون مبالغة مصنوعة من الذهب الأصفر عيار 18 قيراط، تتميز بوزن
+                                    ومقاس متوسط.
+                                </p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $600</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="quick-product-12" aria-hidden="true" aria-labelledby="quick-product-12-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-12-label">من قسم الأحجار الملونة</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2" src="images/product/product12.jpg"
+                                    alt="صورة بروش فراشة"> <button class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button>
+                            </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">بروش فراشة</h1>
+                                <p class="product-description">دبوس صدر بشكل فراشة مرصع بأحجار كريمة ملونة. قطعة فنية
+                                    تضيف
+                                    حيوية وسحراً لإطلالتك. مرصع بأحجار الزركون الملونة
+                                    على هيكل مطلي بالروديوم.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $800</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الأحجار الملونة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--modal slider-->
+        <div class="modal fade" id="slider-product-1" aria-hidden="true" aria-labelledby="quick-product-1-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-1-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products4.png" alt="صورة أساور هندية"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">أساور هندية</h1>
+                                <p class="product-description">أساور رفيعة قابلة للتكديس من الذهب الأصفر. تصميم شرقي
+                                    تقليدي
+                                    بلمسة عصرية، مثالية للإطلالات اليومية أو للمناسبات الخاصة.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $980</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-2" aria-hidden="true" aria-labelledby="quick-product-2-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-2-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products1.png" alt="صورة قلادة ألماس"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">قلادة ألماس</h1>
+                                <p class="product-description">قلادة من الألماس الأبيض توحي بالرقة والنعومة. تصميم
+                                    كلاسيكي
+                                    يضيف لمسة من البريق والأناقة الخالدة إلى أي إطلالة.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $3500</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-3" aria-hidden="true" aria-labelledby="quick-product-3-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-3-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products2.png" alt="صورة خاتم ذهب"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">خاتم ذهب</h1>
+                                <p class="product-description">خاتم ذهب أبيض بتصميم كلاسيكي ناعم. قطعة أساسية تتميز
+                                    بالبساطة
+                                    والرقي، مناسبة للارتداء اليومي أو كخاتم وعد.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $600</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-4" aria-hidden="true" aria-labelledby="quick-product-4-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-4-label">من قسم الفضة</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products3.png" alt="صورة أقراط فضة"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">أقراط فضة</h1>
+                                <p class="product-description">أقراط فضة إسترليني بتصميم متدلي ومطلي بالروديوم اللامع.
+                                    تمنحك
+                                    تألقاً ملفتاً وتفاصيل دقيقة لا تقاوم.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $250</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الفضة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-5" aria-hidden="true" aria-labelledby="quick-product-5-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-5-label">من قسم الفضة</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products5.png" alt="صورة سوار فضة"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">سوار فضة</h1>
+                                <p class="product-description">سوار كف من الفضة الاسترليني عيار 925 بتصميم ناعم ومزخرف.
+                                    قطعة
+                                    فريدة لإضافة لمسة جمالية أنيقة على يديك.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $400</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الفضة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-6" aria-hidden="true" aria-labelledby="quick-product-6-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-6-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products6.png" alt="صورة خاتم زفاف"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">خاتم زفاف</h1>
+                                <p class="product-description">خاتم زفاف كلاسيكي مصقول من الذهب الأصفر بتصميم إيطالي.
+                                    رمز
+                                    خالد للحب والالتزام بلمسة من الفخامة التقليدية.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $650</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-7" aria-hidden="true" aria-labelledby="quick-product-7-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-7-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products7.png" alt="صورة طقم ألماس"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">طقم ألماس</h1>
+                                <p class="product-description">طقم قلادة وأقراط وخاتم مرصع بألماس بافيه صغيرة. مجموعة
+                                    متكاملة
+                                    تضفي الأناقة والرقي على إطلالاتك الفاخرة.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $4500</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-8" aria-hidden="true" aria-labelledby="quick-product-8-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-8-label">من قسم الذهب</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products8.png" alt="صورة قلادة ذهب"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">قلادة ذهب</h1>
+                                <p class="product-description">قلادة بطول متوسط من الذهب الوردي مع دلاية على شكل مفتاح.
+                                    تصميم
+                                    رقيق وعصري يرمز إلى الأمل والمستقبل.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star-half-stroke"></i> <i class="fa-regular fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $1000</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الذهب</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-9" aria-hidden="true" aria-labelledby="quick-product-9-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-9-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products9.png" alt="صورة أقراط سوليتير"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">أقراط سوليتير</h1>
+                                <p class="product-description">أقراط مرصعة بألماس سوليتير بقصة دائرية عيار 0.5 قيراط لكل
+                                    قطعة. أناقة بسيطة لا تخفت مع الزمن، الخيار الأمثل للمرأة العصرية.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half-stroke"></i>
+                                    </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $2800</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-10" aria-hidden="true" aria-labelledby="quick-product-10-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-10-label">من قسم الفضة</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products10.png" alt="صورة بروش فضة"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">بروش فضة</h1>
+                                <p class="product-description">بروش عتيق من الفضة مؤكسدة بشكل زهرة، مرصع بصدف اللؤلؤ
+                                    الطبيعي. قطعة مميزة تضيف لمسة من الفخامة الكلاسيكية إلى ملابسك.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $350</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الفضة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-11" aria-hidden="true" aria-labelledby="quick-product-11-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-11-label">من قسم الألماس</h1> <button
+                            type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products11.png" alt="صورة خاتم خطوبة"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">خاتم خطوبة</h1>
+                                <p class="product-description">خاتم ألماس بقصة بيضاوية مع إطار من الذهب الأبيض. تصميم
+                                    فاخر
+                                    ورومانسي يجعله الخيار الأمثل لطلب الزواج أو الاحتفال بذكرى عزيزة.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $4900</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الألماس</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="modal fade" id="slider-product-12" aria-hidden="true" aria-labelledby="quick-product-12-label"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="quick-product-12-label">من قسم الفضة</h1> <button type="button"
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row row-cols-1 row-cols-md-2">
+                            <div class="col"> <img class="img-fluid img-model mb-2"
+                                    src="images/slider products/products12.png" alt="صورة خلخال فضة"> <button
+                                    class="btn btn-primary w-100 mb-2">كافة
+                                    التفاصيل</button> </div>
+                            <div class="col">
+                                <h1 class="modal-title fs-5 mb-3">خلخال فضة</h1>
+                                <p class="product-description">خلخال بتصميم سلسلة رقيقة من الفضة مزين بدلايات على شكل
+                                    قلب
+                                    صغير. إضافة مثالية لإطلالة صيفية جذابة.</p>
+                                <div class="quick-reviews mb-3"> <span>تقييمات المستخدمين : </span>
+                                    <div class="starts d-inline-flex"> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> </div>
+                                </div>
+                                <div class="price mb-3"> <span>السعر: $180</span> </div>
+                                <div class="btns d-flex gap-2">
+                                    <div class="btn-group btns-quantity"> <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">0</button> <button type="button"
+                                            class="btn">-</button>
+                                    </div>
+                                    <div class="d-flex gap-1 add-btn"> <button class="btn btn-success">إضافة إلى
+                                            مجموعتي</button> <button class="btn btn-danger">شراء الآن</button> </div>
+                                </div>
+                                <hr>
+                                <div class="gategory mb-3"> <span>التصنيفات:</span> <a href="#"
+                                        class="modal-gategory">الفضة</a> </div>
+                                <div class="share"> <span>مشاركة عبر :</span>
+                                    <div class="share-icon d-inline-flex gap-2">
+                                        <div class="social-icons d-flex gap-3"> <a href="#" target="_blank"
+                                                class="facebook"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"
+                                                target="_blank" class="instagram"><i
+                                                    class="fa-brands fa-instagram"></i></a>
+                                            <a href="#" target="_blank" class="whatsapp"><i
+                                                    class="fa-brands fa-whatsapp"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">Modal 2</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Hide this modal and show the first with the button below.
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-primary" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Back to
+                        first</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="JS/bootstrap.js"></script>
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>
